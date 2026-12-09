@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T17:43:25.758866+00:00",
+  "updated_at": "2026-12-09T20:00:54.430433+00:00",
   "region": "kr",
-  "patch": "16.23.1",
-  "ddragon_version": "16.23.1",
+  "patch": "16.24.1",
+  "ddragon_version": "16.24.1",
   "pool": {
     "TOP": [
       "KSante",
